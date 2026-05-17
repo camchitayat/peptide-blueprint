@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f4eadc;
+  --foreground: #2d261f;
+  --muted: #786b5d;
+  --border: #dfcfba;
+  --card: #fff9f0;
+  --accent: #8a6240;
+  --accent-deep: #5d3d2a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(circle at top left, rgba(255, 249, 240, 0.94), transparent 34rem),
+    linear-gradient(180deg, #f4eadc 0%, #efe0cc 48%, #f7efe4 100%);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+  text-rendering: geometricPrecision;
+}
+
+::selection {
+  background: rgba(138, 98, 64, 0.22);
+}
+
+.font-serif-display {
+  font-family: Georgia, "Times New Roman", Times, serif;
+}
