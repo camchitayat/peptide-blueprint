@@ -85,6 +85,34 @@ export default function Home() {
               clear framework for filtering hype, recognizing red flags, and
               asking smarter questions before you spend money.
             </p>
+            <div className="mt-10 max-w-xl rounded-[2rem] border border-[#c8ae8e] bg-[#2d261f] p-4 text-[#fff9f0] shadow-[0_28px_80px_rgba(93,61,42,0.16)]">
+              <div className="rounded-[1.5rem] border border-[#d8c1a7]/25 px-5 py-6 sm:px-6">
+                <div className="flex flex-col gap-5 sm:flex-row sm:items-end sm:justify-between">
+                  <div>
+                    <p className="text-xs uppercase tracking-[0.36em] text-[#d8c1a7]">
+                      Digital Edition
+                    </p>
+                    <p className="mt-3 text-sm uppercase tracking-[0.22em] text-[#e9dac8]">
+                      44-page guide
+                    </p>
+                  </div>
+                  <p className="font-serif-display text-5xl leading-none tracking-[-0.06em] text-[#f7efe4]">
+                    $19.99
+                  </p>
+                </div>
+                <a
+                  href={gumroadCheckoutUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-7 inline-flex w-full justify-center rounded-full bg-[#fff9f0] px-7 py-4 text-sm font-semibold uppercase tracking-[0.22em] text-[#2d261f] transition duration-300 hover:-translate-y-0.5 hover:bg-[#eadcc8] hover:brightness-105 hover:shadow-[0_20px_55px_rgba(255,249,240,0.14)]"
+                >
+                  Get Instant Access
+                </a>
+                <p className="mt-4 text-center text-[0.68rem] uppercase tracking-[0.2em] text-[#d8c1a7]/85">
+                  Secure checkout • Instant access
+                </p>
+              </div>
+            </div>
           </motion.div>
 
           <motion.div variants={fadeUp} className="md:justify-self-end">
@@ -110,7 +138,7 @@ export default function Home() {
               </a>
             </div>
             <p className="mt-4 text-center text-xs uppercase tracking-[0.22em] text-[#8a6f5b] sm:text-left">
-              Instant download • $49 digital edition
+              Instant download • $19.99 digital edition
             </p>
           </motion.div>
         </motion.div>
@@ -122,7 +150,7 @@ export default function Home() {
           className="mx-auto max-w-7xl rounded-[2rem] border border-[#dfcfba] bg-[#fff9f0]/70 p-3 shadow-[0_30px_100px_rgba(93,61,42,0.11)] backdrop-blur"
         >
           <div className="grid gap-3 rounded-[1.5rem] border border-[#eadcc8] p-4 md:grid-cols-3 md:p-5">
-            {["Hundreds of hours distilled", "No guru promises", "Signal over noise"].map(
+            {["Hundreds of hours distilled", "Science-backed", "Signal over noise"].map(
               (item) => (
                 <div
                   key={item}
@@ -138,12 +166,17 @@ export default function Home() {
 
       <Section id="problem" eyebrow="The problem" title="The peptide conversation rewards confusion.">
         <div className="grid gap-8 md:grid-cols-[0.85fr_1.15fr]">
-          <p className="text-xl leading-9 text-[#6d5d4e]">
-            Most people enter the category through scattered threads, extreme
-            claims, half-context protocols, and vendor pages designed to sell.
-            The result is not clarity. It is overstimulation dressed up as
-            research.
-          </p>
+          <div>
+            <p className="text-xl leading-9 text-[#6d5d4e]">
+              Most people enter the category through scattered threads, extreme
+              claims, half-context protocols, and vendor pages designed to sell.
+              The result is not clarity. It is overstimulation dressed up as
+              research.
+            </p>
+            <blockquote className="mt-8 border-l border-[#c8ae8e] bg-[#fff9f0]/55 px-6 py-5 font-serif-display text-2xl leading-9 tracking-[-0.03em] text-[#3d3127]">
+              Make decisions based on your goals &mdash; not an influencer&apos;s.
+            </blockquote>
+          </div>
           <div className="grid gap-4">
             {[
               "Too much information, not enough filtration.",
@@ -285,7 +318,7 @@ export default function Home() {
               44-page digital edition
             </p>
             <p className="font-serif-display mt-6 text-6xl leading-none tracking-[-0.06em] text-[#f7efe4] sm:text-7xl">
-              $49
+              $19.99
             </p>
             <p className="mx-auto mt-7 max-w-2xl text-lg leading-8 text-[#e9dac8]">
               For readers who want the deep research distilled into a clear,
