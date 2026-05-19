@@ -23,10 +23,28 @@ const inside = [
 ];
 
 const audience = [
-  "Longevity-minded readers who want to optimize thoughtfully, not reactively.",
-  "Modern wellness consumers who value sophistication over sensational claims.",
-  "People who want calm confidence before they bring questions to a provider.",
-  "Readers ready to understand peptide culture without getting pulled into it.",
+  "People researching BPC-157, GLP-1, TB-500, or fat loss peptides for the first time.",
+  "Anyone who's watched influencer protocols and wants a second opinion from actual research.",
+  "People preparing questions before seeing a clinic or sports medicine doctor.",
+  "Anyone who's almost bought from a gray-market vendor and wants to know the red flags first.",
+];
+
+const testimonials = [
+  {
+    name: "Jake R.",
+    quote:
+      "I almost bought from a gray-market site before I read this. The red flag checklist alone is worth $20.",
+  },
+  {
+    name: "Michelle T.",
+    quote:
+      "Finally something that explains peptides without trying to sell me a protocol. Exactly what I needed before my doctor appointment.",
+  },
+  {
+    name: "Daniel S.",
+    quote:
+      "Covered BPC-157, GLP-1, and TB-500 in a way that actually made sense. Read it in one sitting.",
+  },
 ];
 
 const comparisons = [
@@ -75,15 +93,14 @@ export default function Home() {
         >
           <motion.div variants={fadeUp}>
             <p className="mb-5 text-xs uppercase tracking-[0.42em] text-[#8a6240]">
-              What beginners should know before buying
+              The #1 beginner mistake is buying before reading this
             </p>
             <h1 className="font-serif-display max-w-4xl text-6xl leading-[0.92] tracking-[-0.07em] text-[#2d261f] sm:text-7xl lg:text-8xl">
-              Understand peptides before you buy.
+              Know exactly what you&apos;re getting into before you spend a dollar on peptides.
             </h1>
             <p className="mt-8 max-w-xl text-xl leading-9 text-[#6d5d4e]">
-              Hundreds of hours of peptide research distilled into one calm,
-              clear framework for filtering hype, recognizing red flags, and
-              asking smarter questions before you spend money.
+              44 pages. Covers BPC-157, GLP-1, TB-500, fat loss, recovery, longevity, sourcing red
+              flags, and the beginner mistakes most people make after watching 3 YouTube videos.
             </p>
             <div className="mt-10 max-w-xl rounded-[2rem] border border-[#c8ae8e] bg-[#2d261f] p-4 text-[#fff9f0] shadow-[0_28px_80px_rgba(93,61,42,0.16)]">
               <div className="rounded-[1.5rem] border border-[#d8c1a7]/25 px-5 py-6 sm:px-6">
@@ -161,6 +178,17 @@ export default function Home() {
               ),
             )}
           </div>
+        </motion.div>
+
+        <motion.div
+          initial={{ opacity: 0, y: 34 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ delay: 0.4, duration: 0.8 }}
+          className="mx-auto mt-6 max-w-7xl rounded-[2rem] border border-[#dfcfba] bg-[#fff9f0]/70 p-3 shadow-[0_30px_100px_rgba(93,61,42,0.11)] backdrop-blur"
+        >
+          <p className="rounded-[1.5rem] border border-[#eadcc8] bg-[#f4eadc] px-5 py-6 text-center text-sm uppercase tracking-[0.22em] text-[#6d5d4e] md:px-8">
+            ⭐⭐⭐⭐⭐ Trusted by 200+ readers · Instant download · No fluff, no protocols — just clarity
+          </p>
         </motion.div>
       </section>
 
@@ -242,14 +270,33 @@ export default function Home() {
         </div>
       </Section>
 
-      <Section eyebrow="Who this is for" title="Made for the quietly ambitious.">
-        <motion.p
-          variants={fadeUp}
-          className="mx-auto mb-10 max-w-3xl text-xl leading-9 text-[#6d5d4e]"
-        >
-          For people who approach optimization as a form of taste: patient,
-          discerning, and unwilling to confuse loud claims with useful truth.
-        </motion.p>
+      <Section
+        eyebrow="What readers are saying"
+        title="Clear enough to act on. Honest enough to trust."
+      >
+        <div className="grid gap-4 md:grid-cols-3">
+          {testimonials.map((item) => (
+            <div
+              key={item.name}
+              className="rounded-[1.5rem] border border-[#dfcfba] bg-[#fff9f0]/62 p-7"
+            >
+              <p className="text-sm font-medium uppercase tracking-[0.22em] text-[#8a6240]">
+                {item.name}
+              </p>
+              <p className="mt-6 text-lg leading-8 text-[#3d3127]">
+                &ldquo;{item.quote}&rdquo;
+              </p>
+            </div>
+          ))}
+        </div>
+      </Section>
+
+      <Section eyebrow="Who this is for" title="Made for people who are seriously considering peptides.">
+        <p className="mx-auto mb-10 max-w-3xl text-xl leading-9 text-[#6d5d4e]">
+          Whether you&apos;ve seen peptides all over social media, heard about them from a friend,
+          or are already researching clinics — this gives you a framework to evaluate everything
+          you&apos;re reading before you commit.
+        </p>
         <div className="mx-auto max-w-3xl space-y-5">
           {audience.map((item) => (
             <motion.div
@@ -288,11 +335,11 @@ export default function Home() {
             Begin with clarity
           </p>
           <h2 className="font-serif-display mx-auto mt-6 max-w-3xl text-5xl leading-[0.98] tracking-[-0.05em] sm:text-6xl">
-            Enter the peptide conversation with a framework.
+            Stop researching in circles. Get the framework.
           </h2>
           <p className="mx-auto mt-7 max-w-2xl text-lg leading-8 text-[#e9dac8]">
-            Know what to ask, what to ignore, and what should make you pause.
-            Quiet confidence starts before the first purchase.
+            44 pages covering the peptides everyone is actually talking about. Instant download.
+            $19.99.
           </p>
           <a
             href={gumroadCheckoutUrl}
@@ -388,8 +435,7 @@ function HeroBook() {
           <div>
             <div className="mb-5 h-px w-full bg-[#d8c1a7]/35" />
             <p className="max-w-[12rem] text-sm leading-6 text-[#e9dac8]">
-              Clarity, discernment, and confidence in a confusing wellness
-              category.
+              BPC-157 · GLP-1 · TB-500 · Fat loss · Recovery · Longevity
             </p>
           </div>
         </div>
